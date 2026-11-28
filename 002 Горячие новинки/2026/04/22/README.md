@@ -6,7 +6,7 @@
 >>Отечественные Новинки (SD, DVD)
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/007/save_picture_1066503.jpg" />
+  <img src="https://master1cbest.ru/picture/007/save_picture_1066503.jpg" />
 </div>
 
 
@@ -31,7 +31,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Зарубежные Новинки (HD, FHD, UHD, 3D)
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/007/save_picture_1066502.jpg" />
+  <img src="https://master1cbest.ru/picture/007/save_picture_1066502.jpg" />
 </div>
 
 
@@ -56,7 +56,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Зарубежные Новинки (HD, FHD, UHD, 3D)
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/007/save_picture_1066494.jpg" />
+  <img src="https://master1cbest.ru/picture/007/save_picture_1066494.jpg" />
 </div>
 
 
@@ -81,7 +81,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Зарубежные Новинки (HD, FHD, UHD, 3D)
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/007/save_picture_1066492.jpg" />
+  <img src="https://master1cbest.ru/picture/007/save_picture_1066492.jpg" />
 </div>
 
 
@@ -106,7 +106,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Зарубежные Новинки (HD, FHD, UHD, 3D)
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/007/save_picture_1066392.jpg" />
+  <img src="https://master1cbest.ru/picture/007/save_picture_1066392.jpg" />
 </div>
 
 
@@ -131,7 +131,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Зарубежные Новинки (HD, FHD, UHD, 3D)
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/007/save_picture_1066389.jpg" />
+  <img src="https://master1cbest.ru/picture/007/save_picture_1066389.jpg" />
 </div>
 
 
@@ -156,7 +156,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Зарубежные Новинки (HD, FHD, UHD, 3D)
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/007/save_picture_1065065.jpg" />
+  <img src="https://master1cbest.ru/picture/007/save_picture_1065065.jpg" />
 </div>
 
 

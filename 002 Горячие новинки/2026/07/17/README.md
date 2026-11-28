@@ -6,7 +6,7 @@
 >>Экранки с рекламой
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/011/save_picture_1077387.jpg" />
+  <img src="https://master1cbest.ru/picture/011/save_picture_1077387.jpg" />
 </div>
 
 
@@ -31,7 +31,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Экранки с рекламой
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/011/save_picture_1077386.jpg" />
+  <img src="https://master1cbest.ru/picture/011/save_picture_1077386.jpg" />
 </div>
 
 
@@ -56,7 +56,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Зарубежные Новинки (HD, FHD, UHD, 3D)
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/011/save_picture_1077369.jpg" />
+  <img src="https://master1cbest.ru/picture/011/save_picture_1077369.jpg" />
 </div>
 
 
@@ -82,7 +82,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Зарубежные Новинки (HD, FHD, UHD, 3D)
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/011/save_picture_1077368.jpg" />
+  <img src="https://master1cbest.ru/picture/011/save_picture_1077368.jpg" />
 </div>
 
 
@@ -108,7 +108,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Зарубежные Новинки (SD, DVD)
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/011/save_picture_1077362.jpg" />
+  <img src="https://master1cbest.ru/picture/011/save_picture_1077362.jpg" />
 </div>
 
 
@@ -133,7 +133,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Зарубежные Новинки (SD, DVD)
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/011/save_picture_1077319.jpg" />
+  <img src="https://master1cbest.ru/picture/011/save_picture_1077319.jpg" />
 </div>
 
 
@@ -158,7 +158,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Зарубежные Новинки (SD, DVD)
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/011/save_picture_1077174.jpg" />
+  <img src="https://master1cbest.ru/picture/011/save_picture_1077174.jpg" />
 </div>
 
 

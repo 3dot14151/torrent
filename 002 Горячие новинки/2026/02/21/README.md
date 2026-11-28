@@ -6,7 +6,7 @@
 >>Зарубежные Новинки (HD, FHD, UHD, 3D)
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/005/save_picture_1057861.jpg" />
+  <img src="https://master1cbest.ru/picture/005/save_picture_1057861.jpg" />
 </div>
 
 
@@ -31,7 +31,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Зарубежные Новинки (HD, FHD, UHD, 3D)
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/005/save_picture_1057857.jpg" />
+  <img src="https://master1cbest.ru/picture/005/save_picture_1057857.jpg" />
 </div>
 
 
@@ -56,7 +56,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Зарубежные Новинки (SD, DVD)
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/005/save_picture_1057856.jpg" />
+  <img src="https://master1cbest.ru/picture/005/save_picture_1057856.jpg" />
 </div>
 
 
@@ -81,7 +81,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Экранки с рекламой
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/005/save_picture_1057807.jpg" />
+  <img src="https://master1cbest.ru/picture/005/save_picture_1057807.jpg" />
 </div>
 
 
@@ -106,7 +106,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Экранки с рекламой
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/005/save_picture_1057805.jpg" />
+  <img src="https://master1cbest.ru/picture/005/save_picture_1057805.jpg" />
 </div>
 
 
@@ -131,7 +131,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Экранки с рекламой
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/005/save_picture_1057804.jpg" />
+  <img src="https://master1cbest.ru/picture/005/save_picture_1057804.jpg" />
 </div>
 
 
@@ -156,7 +156,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Экранки с рекламой
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/005/save_picture_1057803.jpg" />
+  <img src="https://master1cbest.ru/picture/005/save_picture_1057803.jpg" />
 </div>
 
 
@@ -181,7 +181,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Экранки с рекламой
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/005/save_picture_1057802.jpg" />
+  <img src="https://master1cbest.ru/picture/005/save_picture_1057802.jpg" />
 </div>
 
 
@@ -206,7 +206,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Экранки с рекламой
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/005/save_picture_1057801.jpg" />
+  <img src="https://master1cbest.ru/picture/005/save_picture_1057801.jpg" />
 </div>
 
 
@@ -231,7 +231,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Экранки с рекламой
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/005/save_picture_1057800.jpg" />
+  <img src="https://master1cbest.ru/picture/005/save_picture_1057800.jpg" />
 </div>
 
 

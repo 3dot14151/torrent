@@ -6,7 +6,7 @@
 >>Экранки
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/001/save_picture_24963.jpg" />
+  <img src="https://master1cbest.ru/picture/001/save_picture_24963.jpg" />
 </div>
 
 
@@ -31,7 +31,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Зарубежные Новинки (HD, FHD, UHD, 3D)
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/001/save_picture_24960.jpg" />
+  <img src="https://master1cbest.ru/picture/001/save_picture_24960.jpg" />
 </div>
 
 
@@ -56,7 +56,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Зарубежные Новинки (HD, FHD, UHD, 3D)
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/001/save_picture_24943.jpg" />
+  <img src="https://master1cbest.ru/picture/001/save_picture_24943.jpg" />
 </div>
 
 
@@ -81,7 +81,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Зарубежные Новинки (HD, FHD, UHD, 3D)
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/001/save_picture_24941.jpg" />
+  <img src="https://master1cbest.ru/picture/001/save_picture_24941.jpg" />
 </div>
 
 

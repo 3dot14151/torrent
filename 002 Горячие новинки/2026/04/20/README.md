@@ -6,7 +6,7 @@
 >>Зарубежные Новинки (HD, FHD, UHD, 3D)
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/007/save_picture_1066181.jpg" />
+  <img src="https://master1cbest.ru/picture/007/save_picture_1066181.jpg" />
 </div>
 
 
@@ -32,7 +32,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Экранки с рекламой
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/007/save_picture_1066158.jpg" />
+  <img src="https://master1cbest.ru/picture/007/save_picture_1066158.jpg" />
 </div>
 
 
@@ -57,7 +57,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Экранки с рекламой
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/007/save_picture_1066157.jpg" />
+  <img src="https://master1cbest.ru/picture/007/save_picture_1066157.jpg" />
 </div>
 
 
@@ -82,7 +82,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Зарубежные Новинки (HD, FHD, UHD, 3D)
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/007/save_picture_1066141.jpg" />
+  <img src="https://master1cbest.ru/picture/007/save_picture_1066141.jpg" />
 </div>
 
 
@@ -107,7 +107,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Зарубежные Новинки (HD, FHD, UHD, 3D)
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/007/save_picture_1066140.jpg" />
+  <img src="https://master1cbest.ru/picture/007/save_picture_1066140.jpg" />
 </div>
 
 
@@ -132,7 +132,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Зарубежные Новинки (SD, DVD)
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/007/save_picture_1066133.jpg" />
+  <img src="https://master1cbest.ru/picture/007/save_picture_1066133.jpg" />
 </div>
 
 
@@ -157,7 +157,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Зарубежные Новинки (SD, DVD)
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/007/save_picture_1066085.jpg" />
+  <img src="https://master1cbest.ru/picture/007/save_picture_1066085.jpg" />
 </div>
 
 
@@ -182,7 +182,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Зарубежные Новинки (HD, FHD, UHD, 3D)
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/007/save_picture_1066073.jpg" />
+  <img src="https://master1cbest.ru/picture/007/save_picture_1066073.jpg" />
 </div>
 
 
@@ -207,7 +207,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Зарубежные Новинки (HD, FHD, UHD, 3D)
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/007/save_picture_1066068.jpg" />
+  <img src="https://master1cbest.ru/picture/007/save_picture_1066068.jpg" />
 </div>
 
 
@@ -232,7 +232,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Зарубежные Новинки (HD, FHD, UHD, 3D)
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/007/save_picture_1066041.jpg" />
+  <img src="https://master1cbest.ru/picture/007/save_picture_1066041.jpg" />
 </div>
 
 
@@ -257,7 +257,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Зарубежные Новинки (SD, DVD)
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/007/save_picture_1066036.jpg" />
+  <img src="https://master1cbest.ru/picture/007/save_picture_1066036.jpg" />
 </div>
 
 
@@ -282,7 +282,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Зарубежные Новинки (SD, DVD)
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/007/save_picture_1066034.jpg" />
+  <img src="https://master1cbest.ru/picture/007/save_picture_1066034.jpg" />
 </div>
 
 
@@ -307,7 +307,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Отечественные Новинки (HD, FHD, UHD, 3D)
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/007/save_picture_1066004.jpg" />
+  <img src="https://master1cbest.ru/picture/007/save_picture_1066004.jpg" />
 </div>
 
 

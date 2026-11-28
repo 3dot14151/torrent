@@ -6,7 +6,7 @@
 >>Зарубежные Новинки (SD, DVD)
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/011/save_picture_1079093.jpg" />
+  <img src="https://master1cbest.ru/picture/011/save_picture_1079093.jpg" />
 </div>
 
 
@@ -31,7 +31,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Зарубежные Новинки (SD, DVD)
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/011/save_picture_1079092.jpg" />
+  <img src="https://master1cbest.ru/picture/011/save_picture_1079092.jpg" />
 </div>
 
 

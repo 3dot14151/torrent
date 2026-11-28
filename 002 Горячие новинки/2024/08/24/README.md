@@ -6,7 +6,7 @@
 >>Экранки
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/002/save_picture_45814.jpg" />
+  <img src="https://master1cbest.ru/picture/002/save_picture_45814.jpg" />
 </div>
 
 
@@ -31,7 +31,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Экранки
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/002/save_picture_45804.jpg" />
+  <img src="https://master1cbest.ru/picture/002/save_picture_45804.jpg" />
 </div>
 
 
@@ -56,7 +56,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Экранки
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/002/save_picture_45760.jpg" />
+  <img src="https://master1cbest.ru/picture/002/save_picture_45760.jpg" />
 </div>
 
 

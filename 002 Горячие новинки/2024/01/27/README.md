@@ -6,7 +6,7 @@ SuperАлиби 2 / Alibi.com 2 (2023) BDRip [H.264/1080p] [UKR звук с ТS]
 >>Экранки с рекламой
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/002/save_picture_120712.jpg" />
+  <img src="https://master1cbest.ru/picture/002/save_picture_120712.jpg" />
 </div>
 
 
@@ -31,7 +31,7 @@ SuperАлиби 2 / Alibi.com 2 (2023) BDRip [H.264] [UKR звук с ТS] [AD]
 >>Экранки с рекламой
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/002/save_picture_120698.jpg" />
+  <img src="https://master1cbest.ru/picture/002/save_picture_120698.jpg" />
 </div>
 
 
@@ -56,7 +56,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Экранки с рекламой
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/002/save_picture_120681.jpg" />
+  <img src="https://master1cbest.ru/picture/002/save_picture_120681.jpg" />
 </div>
 
 
@@ -81,7 +81,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Экранки с рекламой
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/002/save_picture_120663.jpg" />
+  <img src="https://master1cbest.ru/picture/002/save_picture_120663.jpg" />
 </div>
 
 

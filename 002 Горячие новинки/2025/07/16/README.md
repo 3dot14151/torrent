@@ -6,7 +6,7 @@
 >>Зарубежные Новинки (HD, FHD, UHD, 3D)
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/002/save_picture_11363.jpg" />
+  <img src="https://master1cbest.ru/picture/002/save_picture_11363.jpg" />
 </div>
 
 
@@ -31,7 +31,7 @@ Minecraft в кино / A Minecraft Movie (2025) WEB-DL [H.265/2160p] [4K, Dolby
 >>Зарубежные Новинки (HD, FHD, UHD, 3D)
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/002/save_picture_11360.jpg" />
+  <img src="https://master1cbest.ru/picture/002/save_picture_11360.jpg" />
 </div>
 
 
@@ -56,7 +56,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Экранки с рекламой
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/002/save_picture_11349.jpg" />
+  <img src="https://master1cbest.ru/picture/002/save_picture_11349.jpg" />
 </div>
 
 
@@ -81,7 +81,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Экранки с рекламой
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/002/save_picture_11343.jpg" />
+  <img src="https://master1cbest.ru/picture/002/save_picture_11343.jpg" />
 </div>
 
 
@@ -106,7 +106,7 @@ Minecraft в кино / A Minecraft Movie (2025) UHD BDRemux [H.265/2160p] [4K, 
 >>Зарубежные Новинки (HD, FHD, UHD, 3D)
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/002/save_picture_11335.jpg" />
+  <img src="https://master1cbest.ru/picture/002/save_picture_11335.jpg" />
 </div>
 
 

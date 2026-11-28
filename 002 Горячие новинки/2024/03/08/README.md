@@ -6,7 +6,7 @@
 >>Экранки с рекламой
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/002/save_picture_113933.jpg" />
+  <img src="https://master1cbest.ru/picture/002/save_picture_113933.jpg" />
 </div>
 
 
@@ -31,7 +31,7 @@ http://master1cbest.ru/main/16-spisok-vseh-resursov.html
 >>Экранки с рекламой
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/002/save_picture_63606.jpg" />
+  <img src="https://master1cbest.ru/picture/002/save_picture_63606.jpg" />
 </div>
 
 

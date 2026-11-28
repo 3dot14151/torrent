@@ -6,7 +6,7 @@
 >>Экранки с рекламой
 
 <div id="header" align="center">
-  <img src="http://master1cbest.ru/picture/002/save_picture_41978.jpg" />
+  <img src="https://master1cbest.ru/picture/002/save_picture_41978.jpg" />
 </div>
 
 
