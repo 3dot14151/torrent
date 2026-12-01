@@ -6,4 +6,4 @@ TG 	  : https://t.me/izofen
 
 Данные разбиты по категориям:
 
-![Пример изображения](https://master1cbest.ru/picture/site/logo.jpg)
+![Пример изображения](http://master1cbest.ru/picture/site/logo.jpg)
